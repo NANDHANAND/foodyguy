@@ -59,29 +59,29 @@ It allows users to explore menus, add items to cart, place orders, and track the
 
 1. Clone this repository:
    
-   git clone https://github.com/NANDHANAND/foodyguy.git
+    - git clone https://github.com/NANDHANAND/foodyguy.git
    
 3. Import the project into Eclipse IDE:
 
-  File → Import → Existing Projects into Workspace
+    - File → Import → Existing Projects into Workspace
 
 3. Configure MySQL Database:
 
-  Create a database foodyguy_db
+   - Create a database foodyguy_db
 
-  Run the SQL script provided (database.sql)
+   - Run the SQL script provided (database.sql)
 
 4. Update DB credentials in DBConnection.java:
 
-  String url = "jdbc:mysql://localhost:3306/foodyguy_db";
-  String username = "root";
-  String password = "yourpassword";
+  - String url = "jdbc:mysql://localhost:3306/foodyguy_db";
+  - String username = "root";
+  - String password = "yourpassword";
 
 5. Run the project on Apache Tomcat Server.
 
 6. Open browser and visit:
 
-  http://localhost:8080/foodyguy
+  - http://localhost:8080/foodyguy
 
 🎯 Future Enhancements
 
@@ -96,7 +96,7 @@ It allows users to explore menus, add items to cart, place orders, and track the
 🤝 Contributing
 
   - Contributions, issues, and feature requests are welcome!
-  - 
+   
   - Feel free to fork this repo and submit pull requests.
 
 🙋 About the Developer
